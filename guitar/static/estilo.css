@@ -1,0 +1,41 @@
+body {
+  background: #111;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+#jogo {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.coluna {
+  width: 80px;
+  height: 400px;
+  background: #333;
+  margin: 10px;
+  position: relative;
+  border: 2px solid white;
+}
+
+.nota {
+  width: 80px;
+  height: 20px;
+  background: red;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.coluna.ativa {
+  background: lime;
+}
+
+.coluna.ativa {
+  background-color: #4caf50; /* verde */
+  box-shadow: 0 0 10px #4caf50;
+  transition: background-color 0.2s;
+}
+
